@@ -1,4 +1,12 @@
+import os
 from dotenv import load_dotenv
+import streamlit as st
+
+os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+os.environ['LANGSMITH_API_KEY'] = st.secrets["LANGSMITH_API_KEY"]
+os.environ['LANGSMITH_PROJECT'] = st.secrets["LANGSMITH_PROJECT"]
+os.environ['LANGSMITH_TRACING'] = st.secrets["LANGSMITH_TRACING"]
+os.environ['LANGSMITH_ENDPOINT'] = st.secrets["LANGSMITH_ENDPOINT"]
 
 load_dotenv()
 
